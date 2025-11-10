@@ -14,7 +14,7 @@
   - Integrated **Microsoft Sentinel** for log analysis, detection, and automated containment.  
   - Performed full **incident response lifecycle** (Detection → Containment → Eradication → Recovery).  
   - Implemented Azure NSG automation via Cloud Shell & CLI.  
-  - 📸 *Screenshots include Azure logs, NSG rules, Sentinel queries, and attacker IP mapping.*
+  - Azure logs, NSG rules, Sentinel queries, and attacker IP mapping.
 
 - <b>SIEM Threat Hunting with Microsoft Sentinel</b>  
   - Designed custom **KQL (Kusto Query Language)** analytics to identify failed RDP attempts.  
@@ -23,7 +23,7 @@
 - <b>Active Directory Lab (On-Premises)</b>  
   - Deployed AD DS, DNS, DHCP, and GPOs in a virtualized SOC lab.  
   - Tested brute-force attack detection and Windows event log correlation.
- - [Azure Honeypot Incident Response Documentation](https://www.youtube.com/watch?v=E2MwRWxDBkA)  
+ - [View Azure Honeypot Incident Response Documentation](https://www.youtube.com/watch?v=E2MwRWxDBkA)  
 ---
 
 <h2>💻 Software Development & AI Projects</h2>
@@ -69,7 +69,7 @@
 [<img align="left" alt="LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin]
 
 [linkedin]: https://www.linkedin.com/in/ofentsephalane/
-
+📧 **Email:** [phalaneofentse515@gmail.com](mailto:phalaneofentse515@gmail.com)
 
 ---
 
