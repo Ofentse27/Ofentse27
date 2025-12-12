@@ -23,8 +23,8 @@
 - <b>Active Directory Lab (On-Premises)</b>  
   - Deployed AD DS, DNS, DHCP, and GPOs in a virtualized SOC lab.  
   - Tested brute-force attack detection and Windows event log correlation.
- - [View Project](https://www.youtube.com/watch?v=E2MwRWxDBkA)  
----
+ - [View Project](https://github.com/Ofentse27/Azure-Honeypot-Detection-Response-)  
+---https://github.com/Ofentse27/Azure-Honeypot-Detection-Response-
 
 <h2>💻 Software Development & AI Projects</h2>
 
