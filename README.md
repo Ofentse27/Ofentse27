@@ -24,7 +24,7 @@
   - Deployed AD DS, DNS, DHCP, and GPOs in a virtualized SOC lab.  
   - Tested brute-force attack detection and Windows event log correlation.
  - [View Project](https://github.com/Ofentse27/Azure-Honeypot-Detection-Response-)  
----https://github.com/Ofentse27/Azure-Honeypot-Detection-Response-
+---
 
 <h2>💻 Software Development & AI Projects</h2>
 
